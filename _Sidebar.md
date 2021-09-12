@@ -1,3 +1,4 @@
+[PanDA Pilot](Home)
 ## Overview
   * [Pilot Architecture](Pilot-architecture) 
   * [Pilot Workflows](Pilot-workflows)
