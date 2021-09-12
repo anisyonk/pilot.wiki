@@ -3,7 +3,7 @@ The Pilot is capable to use externally defined copy tools or available backend A
 
 The logic implementing file transfer operation for `stage-in` and `stage-out` modes using corresponding library or external tool is isolated into dedicated Pilot [copytool](../../tree/master/pilot/copytool) module.
 
-Each copytool module relies on following settings to configure and customize top Staging workflow (implemented in [Data API](../Pilot-APIs#data-api)) for file transfer operations:
+Each copytool module relies on following settings to configure and customize top Staging workflow (implemented in [Data API](../wiki/Pilot-APIs#data-api)) for file transfer operations:
 
 | parameter| type |default value| description
 | ---------|:--:|:--:|:--|
