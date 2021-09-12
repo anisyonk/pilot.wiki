@@ -12,8 +12,17 @@ Each copytool module relies on following settings to configure and customize top
 |`require_input_protocols`|boolean|False|indicates if given copytool requires input protocols and manual generation of input replicas for `stage-in`
 |`require_protocols`|boolean|**True**| indicates if given copytool requires protocols to be resolved first for `stage-out`
 |`check_availablespace`|boolean|**True**|indicates whether space check should be applied before `stage-in` transfers using given copytool
-|`resolve_surl`|handler|-|Get final destination SURL for file to be transferred. Can be customized at the level of specific copytool
-|`resolve_replica`|handler|-|Resolve input replica (matched by `domain`) first according to `primary_schemas`, if not found then look up within `allowed_schemas`. Can be customized at the level of specific copytool
+|`resolve_surl`|handler|`StagingClient.resolve_surl`|Get final destination SURL for file to be transferred. Can be customized at the level of specific copytool
+|`resolve_replica`|handler|`StageInClient.resolve_replica`|Resolve input replica (matched by `domain`) first according to `primary_schemas`, if not found then look up within `allowed_schemas`. Can be customized at the level of specific copytool
+
+In addition to these settings, each copytool module must implement following interface functions:
+
+|function signature|arguments|description
+|---------|--|--|
+|is_valid_for_copy_in(files)| `files`: list of input `FileSpec` entries | Check if passed `files` list is valid (allowed) for `stage-in` operation. Typically returns `True` 
+|is_valid_for_copy_out(files)|`files`: list of output `FileSpec` entries |Check if passed `files` list is valid (allowed) for `stage-out` operation. Typically returns `True` 
+|copy_in(files, **kwargs)|<ul><li>`files`: list of `FileSpec` entries</li><li>`kwargs`: extra arguments passed by top workflow</li></ul>| Download (stage-in) given `files` using copytool related implementation. Copytool should update corresponding state fields of `FileSpec` object (status, status_code) 
+|copy_out(files, **kwargs)|<ul><li>`files`: list of `FileSpec` entries</li><li>`kwargs`: extra arguments passed by top workflow</li></ul>| Upload (stage-out) given `files` using copytool related implementation. Copytool should update corresponding state fields of `FileSpec` object (status, status_code) 
 
 The current range of supported copy tools is described below.
 
