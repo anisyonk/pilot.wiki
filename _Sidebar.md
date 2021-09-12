@@ -15,7 +15,6 @@
     * [Pilot Configuration](Pilot-configuration)
   * [Timing Measurements](Timing-measurements)
   * [Copy Tools](Copy-tools)
-
 ### Developer pages
   * [Job Object](Job-object) 
   * [Pilot APIs](Pilot-APIs)
@@ -24,6 +23,5 @@
   * [Python](Python)
   * [Xcache](Xcache) 
   * [Utility Commands](Utility-commands)
-
 ### Related links
   * [More Information](More-information)
