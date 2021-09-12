@@ -12,7 +12,7 @@
   * [Special Algorithms](Special-Algorithms-and-Functionalities)
   * Configuration
     * [Input options](Pilot-options)
-    * [Configuration file] (Pilot-configuration)
+    * [Configuration file](Pilot-configuration)
   * [Timing Measurements](Timing-measurements)
   * [Copy Tools](Copy-tools)
 
