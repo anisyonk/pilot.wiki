@@ -1,5 +1,3 @@
-[Home](Home)
-
  **Overview**
   * [Introduction](Home)
   * [Pilot Architecture](Pilot-architecture) 
