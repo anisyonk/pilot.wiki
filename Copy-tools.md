@@ -7,7 +7,7 @@ Each copytool module relies on following settings to configure and customize top
 
 | parameter| type |default value| description
 | ---------|:--:|:--:|:--|
-|`allowed_schemas`|boolean| _any enabled for PandaQueue_| a prioritized list of supported schemas for transfers by given copytool
+|`allowed_schemas`|list| _any enabled for PandaQueue_| a prioritized list of supported schemas for transfers by given copytool
 |`require_replicas`|boolean|False|indicates if given copytool requires input replicas to be resolved first from `Rucio` before `stage-in`
 |`require_input_protocols`|boolean|False|indicates if given copytool requires input protocols and manual generation of input replicas for `stage-in`
 |`require_protocols`|boolean|**True**| indicates if given copytool requires protocols to be resolved first for `stage-out`
@@ -28,8 +28,8 @@ The current range of supported copy tools is described below.
 
 | Copy tool |Require replicas<br> for stage-in| Require protocols <br>for stage-out| Allowed schemas | description
 | ----------|:--:|:--:| ----- |:--|
-| `gfal`    |:heavy_check_mark:|:x:| `['srm', 'gsiftp', 'root']` | GFAL2
-| `gs`      |:x:|:x:| `['gs', 'srm', 'gsiftp', 'https', 'davs', 'root']` | Google Cloud Storage
+| [`gfal`](../../blob/master/pilot/copytool/gfal.py)|:heavy_check_mark:|:x:| `['srm', 'gsiftp', 'https', 'davs', 'root']` | GFAL2
+| `gs`      |:x:|:heavy_check_mark:| `['gs', 'srm', 'gsiftp', 'https', 'davs', 'root']` | Google Cloud Storage
 | `mv`      |:x:|:x:| `['gs', 'srm', 'gsiftp', 'https', 'davs', 'root']` | Google Cloud Storage
 
 [JobMover](../../blob/master/movers/mover.py#L32)
