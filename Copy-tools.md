@@ -2,4 +2,4 @@ The Pilot uses externally defined copy tools for file transfers. The current ran
 
 | Copy tool     | require_replicas | allowed_schemas | description
 | ------------- |-----------| -----|--:|
-| `gfal`| - [x]| `#!python ['srm', 'gsiftp', 'root']` | GFAL2
+| `gfal`        |<li> [x] A completed task</li>| `json ['srm', 'gsiftp', 'root']` | GFAL2
