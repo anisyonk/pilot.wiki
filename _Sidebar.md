@@ -1,5 +1,5 @@
 [Home](Home)
-## Overview
+ **Overview**
   * [Introduction](Home)
   * [Pilot Architecture](Pilot-architecture) 
   * [Pilot Workflows](Pilot-workflows)
@@ -8,7 +8,7 @@
   * [Metadata](Metadata)
   * [Examples](./Examples)
 
-## Developer pages
+** Developer pages**
   * [Job Object](Job-object) 
   * [Pilot APIs](Pilot-APIs)
     * [Standard Workflow](Standard-workflow) 
@@ -16,5 +16,5 @@
   * [Metadata](Metadata)
   * [Examples](./Examples)
 
-## Related links
+**Related links**
   * [More Information](More-information)
