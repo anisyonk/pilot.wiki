@@ -17,5 +17,5 @@
   * [Metadata](Metadata)
   * [Examples](./Examples)
 
-##Related links##
+##Related links
   * [More Information](More-information)
