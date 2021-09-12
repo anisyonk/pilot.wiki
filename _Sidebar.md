@@ -10,7 +10,8 @@
   * [Error Codes](Error-codes)
   * [Containers](Containers)
   * [Special Algorithms](Special-Algorithms-and-Functionalities)
-  * Configuration
+  * Pilot Configuration
+    * [Environment variables](Pilot-env)
     * [Input options](Pilot-options)
     * [Configuration file](Pilot-configuration)
   * [Timing Measurements](Timing-measurements)
