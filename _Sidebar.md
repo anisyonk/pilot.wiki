@@ -11,8 +11,8 @@
   * [Containers](Containers)
   * [Special Algorithms](Special-Algorithms-and-Functionalities)
   * Configuration
-    * [Pilot Options](Pilot-options)
-    * [Pilot Configuration](Pilot-configuration)
+    * [Input options](Pilot-options)
+    * [Configuration file] (Pilot-configuration)
   * [Timing Measurements](Timing-measurements)
   * [Copy Tools](Copy-tools)
 
