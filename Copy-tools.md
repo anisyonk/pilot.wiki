@@ -28,7 +28,7 @@ The current range of supported copy tools is described below.
 
 | Copy tool |Require replicas<br> (stage-in)| Require input protocols<br> (stage-in)| Require protocols <br> (stage-out)| Check space<br>(stage-in) | Allowed schemas | description
 | ----------|:--:|:--:|:--:|:--:| ----- |:--|
-| [`gfal`](../../tree/master/pilot/copytool/gfal.py) or `gfal-copy`|:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|`['srm', 'gsiftp', 'https', 'davs', 'root']` | GFAL2 tool (`gfal-copy` command)
+| [`gfal`](../tree/master/pilot/copytool/gfal.py) or `gfal-copy`|:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|`['srm', 'gsiftp', 'https', 'davs', 'root']` | GFAL2 tool (`gfal-copy` command)
 | [`gs`](../../tree/master/pilot/copytool/gs.py)|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| `['gs', 'srm', 'gsiftp', 'https', 'davs', 'root']` | Google Cloud Storage (`google.cloud` API)
 | [`lsm`](../../tree/master/pilot/copytool/lsm.py)|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:| `['srm', 'gsiftp', 'root']` | Local site mover (`lsm-get`, `lsm-put` commands)
 | [`mv`](../../tree/master/pilot/copytool/mv.py)|:x:|:x:|:heavy_check_mark:|:x:| _any_ | Move file using filesystem commands (`ln -s` for stage-in, `mv` for stage-out)
